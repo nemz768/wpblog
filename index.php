@@ -54,7 +54,7 @@
 						<li><a href="#" class="page-numbers">2</a></li>
 						<li><a href="#" class="page-numbers">3</a></li>
 						<li><a href="#" class="page-numbers">4</a></li>
-						<li><a href="#" class="next page-numbers">Next</a></li>
+						<li><a href="#" class="next page-numbers">Next!!!</a></li>
 					</ul>
        			 </div>
 			
