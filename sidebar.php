@@ -6,7 +6,7 @@
 								<h6> Newsletter </h6>							
 							</div>
 							
-							<p> Subscribe to our email newsletter for useful tips and resources.</p>
+							<p> Subscribeeeeee to our email newsletter for useful tips and resources.</p>
 							
 							<form>
 						  		<div class="form-group blog_form">
